@@ -1,0 +1,25 @@
+Test Log
+
+Test 1 - 4/12/2026 AM - Tested the basic function of product and inventory classes by adding a product and printing it.
+
+Test: Passed
+
+Test 2 - 4/12/2026 AM - Tested the new menu system which worked well. Menu now lets us add items and see our inventory and quit the app.
+
+Test : Passed
+
+Test 3 - 4/12/2026 AM - Testing the input validation function
+
+Test: Passed, although initially not working due to not saving the file after adding the method.
+
+Test 4 - 4/12/2026 PM - Testing the basic hash tables
+
+Test: Passed
+
+Test 5 - 05/12/2026 - Tested the new search options ( search by name, category, set name and partial name.
+
+Test: Passed
+
+Test 6 - 05/12/2026 - Testing if two things with the same index can coexist in the hash tables otherwise, we can only have one item per bucket
+
+Test: Failed - After doing some more research, I now realise that I need to use something called "parallel chaining"; this allows buckets to hold more than one entry, which we will definitely need. Wrote more about this issue in devlog

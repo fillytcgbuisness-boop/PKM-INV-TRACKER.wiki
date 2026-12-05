@@ -43,3 +43,7 @@ test : passed
 Test 11 - 05/12/2026 - Checking update function works
 
 Test : Failed : during the test, the update worked, and when I used display inventory it showed the correct inventory; even the linear search (partial name search) provided the correct results; however, the hash tables didn't. This is because they are a separate list that isn't updated automatically, unlike the products value. To fix this, I need to have the hash tables also updated inside the update function/method not sure which to put it in yet.
+
+Test 12 - 05/12/2026 - Testing if the fixed version works
+
+Test : Everything now works well with the update function

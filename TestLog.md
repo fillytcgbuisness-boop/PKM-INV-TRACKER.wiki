@@ -35,3 +35,7 @@ Test : failed; the search method needs to be updated to search through every ent
 Test 9 - 05/12/2026 - New search algorithm made that goes through every entry in the bucket.
 
 Test : passed
+
+Test 10 - 05/12/2026 - Tested the new hash tables search method through main menu
+
+test : passed

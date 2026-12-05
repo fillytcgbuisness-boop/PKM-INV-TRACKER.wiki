@@ -1,15 +1,9 @@
-Welcome to the PKM-INV-TRACKER wiki!
+Pokemon Inventory Manager Development Wiki
 
+Development Log / Development Issues
 
-**Pokémon Inventory Manager – Development Wiki**
+4/12/2026 AM - Development has just begun; the programme has the product and inventory classes, and my tests have shown me that the products can be made, stored and displayed properly. Python couldn't import the Product class; I fixed it by saving the files and running them again. Sometimes stuff doesn't update properly until you save in VSCode on Mac. Python also couldn't locate the project file when I pressed Run, so I had to use commands in the terminal; this seems to have fixed itself. This is written 15min later, and the issue is back; not sure what's going on, but I will stick to using the terminal to execute stuff. I have added a menu today to interact with the script to make testing easier as well. The menu lets us use the app, and so far it has two features: add item and show inventory. I just realised we also have no input validation, so I'm going to need to add that before I can work on anything else before I can forget. It cannot be possible for users to enter stuff like -5 for quantity, and it is a silly oversight.
 
-Project Objectives
--make a working inventory management system
--use py lists to store product records
--use custom hash tables using separate chaining
--make use of searching and sorting algorithms
--test the app's functionality
+Creating this, I have realised a crucial flaw in my idea. A hash table that finds items by SKU might be most effective, but it is not the most convenient or realistic for the user as they would have to memorise every record's SKU, which is unrealistic. Instead, I will change the Hash tables to use the card names as the key. The core ideas stay the same, separate chaining will still be used to handle collisions, which occur when different card names are mapped to the same bucket index. This design should be much easier for the user to use.
 
-Development Progress
-
-Development has just begun, the programme has the product and inventory classes, and my tests have shown me that the products can be made, stored and displayed properly.
+04/12/2026 PM - I started to add hash tables. I am making another class for the hashtable and im going to use a simple hash that converts my letters to Unicode one by one using a loop and then uses % (modulo) operator to turn them into a number that fits in the bucket (0-9). Created an insert function that adds items to the tables. I then went to my main.py to use the hashtable in my main code. I then created search function to search the hash tables and I'm going to add that as a feature in the main GUI. Had to change the exit function to work on menu number 4 rather than 3.

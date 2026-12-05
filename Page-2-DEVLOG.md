@@ -2,7 +2,9 @@
 
 05/12/2026 PM - With hash tables now being finished and working, I'm going to move on to the development of the next major feature, updating items. I added the update function using both the main.py script and the inventory.py class to help dev it and make the architecture look better. Next I'm going to be testing it in test log 10. I had to add update method to my hashtable class. I had to get AI to help me a bit for the update function because i didnt really understand how the commands around a hashtable work. 
 
-"               if not entry[1]:
+"
+
+                if not entry[1]:
                     bucket.remove(entry) #if the bucket empty now removes
                                         #empty charizard entry
 

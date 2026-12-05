@@ -23,3 +23,15 @@ Test: Passed
 Test 6 - 05/12/2026 - Testing if two things with the same index can coexist in the hash tables otherwise, we can only have one item per bucket
 
 Test: Failed - After doing some more research, I now realise that I need to use something called "parallel chaining"; this allows buckets to hold more than one entry, which we will definitely need. Wrote more about this issue in devlog
+
+Test 7 - 05/12/2026 - Testing to see if updates hash table insert method lets me insert multiple items per bucket.
+
+Test : Passed
+
+Test 8 - 05/12/2026 - Testing capabilities of the new hash tables
+
+Test : failed; the search method needs to be updated to search through every entry in the bucket rather than just the first one.
+
+Test 9 - 05/12/2026 - New search algorithm made that goes through every entry in the bucket.
+
+Test : passed

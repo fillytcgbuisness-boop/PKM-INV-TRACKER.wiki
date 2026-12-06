@@ -22,3 +22,5 @@ During testing i realised i forgot to put sort_by variable in part of the sort a
 "
 
 This is the code i added to solve this problem.
+
+With this, the app is done, all that's left to do now is testing, which will be in the test log

@@ -55,3 +55,5 @@ Test : Failed - The sort only returned one item. explained in devlog page 3
 Test 14 - 06/12/2026 - sort function take 2
 
 test : passed
+
+APP DESIGN FINISHED - EVERYTHING AFTER TEST 14 IS FINAL FUNCTIONALITY TESTING

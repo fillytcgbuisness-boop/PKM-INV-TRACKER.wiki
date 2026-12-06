@@ -14,4 +14,5 @@
 
 "
 
-This is what AI helped me with
+This is what AI helped me with. After testing this feature and making sure everything is working smoothly and none of the methods are messing with each other I realised i need to make a delete function to delete records so I started to do that by creating it in inventory function and calling it in main and making a new main menu option.
+

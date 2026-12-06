@@ -47,3 +47,11 @@ Test : Failed : during the test, the update worked, and when I used display inve
 Test 12 - 05/12/2026 - Testing if the fixed version works
 
 Test : Everything now works well with the update function
+
+Test 13 - 06/12/2026 - testing new sort function
+
+Test : Failed - The sort only returned one item. explained in devlog page 3 
+
+Test 14 - 06/12/2026 - sort function take 2
+
+test : passed

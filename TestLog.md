@@ -57,3 +57,23 @@ Test 14 - 06/12/2026 - sort function take 2
 test : passed
 
 APP DESIGN FINISHED - EVERYTHING AFTER TEST 14 IS FINAL FUNCTIONALITY TESTING
+
+
+Test 15 - Large dataset testing
+
+Generated 1,000 products and tested Merge Sort and hash table lookups.
+
+Result: Passed - Sorting and lookups worked correctly.
+
+Test 16 - Functional testing
+
+Tested adding, updating, deleting, searching, sorting and empty inventory behaviour.
+
+Result: Passed - All functions worked as expected.
+
+
+Test 17 - Edge-case testing
+
+Tested duplicate names, CAT/ACT hash collisions, zero values, invalid inputs and hash table synchronisation.
+
+Result: Passed - All edge cases were handled correctly.
